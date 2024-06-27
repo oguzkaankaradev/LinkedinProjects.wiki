@@ -16,3 +16,5 @@
 * **HasShoppingCartItems:** Indicates whether the customer has items in their shopping cart, which helps in performance optimization.
 * **FailedLoginAttempts and CannotLoginUntilDateUtc:** The number of failed login attempts and account lockout duration, enhancing security.
 * **Active and Deleted:** Indicates whether the customer is active or deleted, used in account management.
+
+https://github.com/oguzkaankaradev/LinkedinProjects/tree/master/src/core.Packages/Domain/Customers
